@@ -1,0 +1,19 @@
+{
+  "name": "repstack-agency-playbooks",
+  "owner": {
+    "name": "GHL Success Academy | RepStack"
+  },
+  "metadata": {
+    "description": "Marketing playbooks for AI and automation agencies",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-agency-playbooks",
+      "source": "./plugins/ai-agency-playbooks",
+      "description": "Messaging canvas, AI marketing funnel, brand guidelines, Meta, Google and YouTube, organic, email and GoHighLevel playbooks for AI and automation agencies and their dental and real estate clients.",
+      "version": "1.1.0",
+      "category": "marketing"
+    }
+  ]
+}

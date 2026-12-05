@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Agency Playbooks"
+  short_description: "Agency and client marketing playbooks, in order"
+  brand_color: "#0B3D2E"
+  default_prompt: "Use $ai-agency-playbooks to build my marketing system, starting with the intake questions."
+policy:
+  allow_implicit_invocation: true

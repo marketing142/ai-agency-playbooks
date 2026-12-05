@@ -1,0 +1,39 @@
+{
+  "name": "ai-agency-playbooks",
+  "version": "1.1.0",
+  "description": "Messaging canvas, AI marketing funnel, brand guidelines, Meta, Google and YouTube, organic, email and GoHighLevel playbooks for AI and automation agencies and their dental and real estate clients.",
+  "author": {
+    "name": "GHL Success Academy | RepStack"
+  },
+  "homepage": "https://github.com/marketing142/ai-agency-playbooks",
+  "repository": "https://github.com/marketing142/ai-agency-playbooks",
+  "license": "SEE LICENSE",
+  "keywords": [
+    "ai-agency",
+    "automation",
+    "gohighlevel",
+    "ghl",
+    "storybrand",
+    "meta-ads",
+    "google-ads",
+    "dental",
+    "real-estate",
+    "marketing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI Agency Playbooks",
+        "shortDescription": "Agency marketing playbooks",
+        "longDescription": "Messaging canvas, AI marketing funnel, brand guidelines, Meta, Google and YouTube, organic, email and GoHighLevel playbooks for AI and automation agencies and their dental and real estate clients. Runs an intake interview, then builds each document in order.",
+        "category": "Productivity",
+        "brandColor": "#0B3D2E",
+        "defaultPrompt": [
+          "Build my agency's marketing system",
+          "Build a marketing system for my dental client",
+          "Build a marketing system for my real estate client"
+        ]
+      }
+    }
+  }
+}

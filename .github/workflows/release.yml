@@ -1,0 +1,30 @@
+name: Build skill release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package skill and starter kit
+        run: |
+          mkdir -p dist
+          cd plugins/ai-agency-playbooks/skills
+          zip -qr ../../../dist/ai-agency-playbooks-skill.zip ai-agency-playbooks
+          cd ../../..
+          A=plugins/ai-agency-playbooks/skills/ai-agency-playbooks
+          cp "$A/assets/audit-log/Campaign Audit Log - Template.xlsx" dist/Campaign-Audit-Log-Template.xlsx
+          cp "$A/assets/audit-log/Campaign Audit Log - Example.xlsx" dist/Campaign-Audit-Log-Example.xlsx
+          cp "$A/assets/audit-log/Code.gs" dist/Code.gs
+          cp "$A/references/30-day-launch.md" dist/30-Day-Launch-Prompts.md
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true
