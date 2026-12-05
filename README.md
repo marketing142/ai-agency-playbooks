@@ -337,8 +337,8 @@ Platform rules change every quarter. To update:
 
 1. Edit the Markdown file in `references/`. Keep section numbers and headings intact.
 2. If you also maintain the designed version, update the matching file in `assets/html/`.
-3. Bump `version` in both `plugin.json` files and `.claude-plugin/marketplace.json`.
-4. Push to GitHub. Claude Code users run `/plugin marketplace update`. Codex users run `codex plugin marketplace upgrade`. Claude web users re-upload the ZIP. Redeploy the MCP server.
+3. Bump `version` in both `plugin.json` files and `.claude-plugin/marketplace.json`. (Same version = the current release's files are replaced. New version = a new release.)
+4. Push to GitHub. The `Publish starter kit` workflow rebuilds the skill ZIP, audit log files and 30-day prompts, and publishes them as the release for the new version. Claude Code users run `/plugin marketplace update`. Codex users run `codex plugin marketplace upgrade`. Claude web users re-upload the ZIP. Redeploy the MCP server.
 
 Each playbook ends with a Sources section linking to the official policy pages it relies on. Review those links when you update.
 

@@ -1,8 +1,14 @@
-name: Build skill release
+name: Publish starter kit
 
+# Every push to main that changes the skill rebuilds the starter kit and
+# publishes it as the release for the version in plugin.json.
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths:
+      - "plugins/**"
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,13 +18,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Read version
+        id: v
+        run: echo "version=$(jq -r .version plugins/ai-agency-playbooks/.claude-plugin/plugin.json)" >> "$GITHUB_OUTPUT"
       - name: Package skill and starter kit
         run: |
           mkdir -p dist
-          cd plugins/ai-agency-playbooks/skills
-          zip -qr ../../../dist/ai-agency-playbooks-skill.zip ai-agency-playbooks
-          cd ../../..
           A=plugins/ai-agency-playbooks/skills/ai-agency-playbooks
+          (cd plugins/ai-agency-playbooks/skills && zip -qr ../../../dist/ai-agency-playbooks-skill.zip ai-agency-playbooks)
           cp "$A/assets/audit-log/Campaign Audit Log - Template.xlsx" dist/Campaign-Audit-Log-Template.xlsx
           cp "$A/assets/audit-log/Campaign Audit Log - Example.xlsx" dist/Campaign-Audit-Log-Example.xlsx
           cp "$A/assets/audit-log/Code.gs" dist/Code.gs
@@ -26,5 +33,15 @@ jobs:
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: v${{ steps.v.outputs.version }}
+          name: AI Agency Playbooks v${{ steps.v.outputs.version }}
+          make_latest: true
           files: dist/*
-          generate_release_notes: true
+          body: |
+            Starter kit for AI and automation agencies.
+
+            - ai-agency-playbooks-skill.zip: upload to Claude (Customize > Skills)
+            - 30-Day-Launch-Prompts.md: prompts, follow-up questions and outputs
+            - Campaign-Audit-Log-Template.xlsx: blank audit log, import into Google Sheets
+            - Campaign-Audit-Log-Example.xlsx: filled example
+            - Code.gs: optional Apps Script for the audit log
