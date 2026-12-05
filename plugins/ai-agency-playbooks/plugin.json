@@ -1,12 +1,12 @@
 {
   "name": "ai-agency-playbooks",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Messaging canvas, AI marketing funnel, brand guidelines, Meta, Google and YouTube, organic, email and GoHighLevel playbooks for AI and automation agencies and their dental and real estate clients.",
   "author": {
     "name": "GHL Success Academy | RepStack"
   },
-  "homepage": "https://github.com/marketing142/ai-agency-playbooks",
-  "repository": "https://github.com/marketing142/ai-agency-playbooks",
+  "homepage": "https://github.com/RepStack-Marketing/ai-agency-playbooks",
+  "repository": "https://github.com/RepStack-Marketing/ai-agency-playbooks",
   "license": "SEE LICENSE",
   "keywords": [
     "ai-agency",

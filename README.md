@@ -37,7 +37,7 @@ Dental clinics and real estate are worked examples. The skill adapts every playb
 
 ## Free starter kit
 
-Everything a new agency needs is on the [latest release](https://github.com/marketing142/ai-agency-playbooks/releases/latest):
+Everything a new agency needs is on the [latest release](https://github.com/RepStack-Marketing/ai-agency-playbooks/releases/latest):
 
 | Download | What it is |
 |---|---|
@@ -212,13 +212,13 @@ Team and Enterprise owners can provision the skill for the whole organization fr
 ### Claude Code
 
 ```bash
-/plugin install ai-agency-playbooks --marketplace marketing142/ai-agency-playbooks
+/plugin install ai-agency-playbooks --marketplace RepStack-Marketing/ai-agency-playbooks
 ```
 
 On older Claude Code versions, use two steps:
 
 ```bash
-/plugin marketplace add marketing142/ai-agency-playbooks
+/plugin marketplace add RepStack-Marketing/ai-agency-playbooks
 /plugin install ai-agency-playbooks@repstack-agency-playbooks
 ```
 
@@ -229,7 +229,7 @@ Then ask: "Build a marketing system for my dental client."
 Option A, skill only (fastest):
 
 ```bash
-git clone https://github.com/marketing142/ai-agency-playbooks.git
+git clone https://github.com/RepStack-Marketing/ai-agency-playbooks.git
 mkdir -p ~/.agents/skills
 cp -r ai-agency-playbooks/plugins/ai-agency-playbooks/skills/ai-agency-playbooks ~/.agents/skills/
 ```
@@ -239,7 +239,7 @@ Restart Codex, then type `$ai-agency-playbooks` or just describe the task.
 Option B, as a plugin:
 
 ```bash
-codex plugin marketplace add marketing142/ai-agency-playbooks
+codex plugin marketplace add RepStack-Marketing/ai-agency-playbooks
 ```
 
 The plugin then appears in the Plugins Directory of the ChatGPT desktop app and Codex. Workspace admins can publish it to their team from chatgpt.com/plugins.

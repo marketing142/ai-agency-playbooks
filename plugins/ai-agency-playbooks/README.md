@@ -5,7 +5,7 @@ Builds the full marketing system for an AI and automation agency, or for that ag
 Install in Claude Code:
 
 ```
-/plugin install ai-agency-playbooks --marketplace marketing142/ai-agency-playbooks
+/plugin install ai-agency-playbooks --marketplace RepStack-Marketing/ai-agency-playbooks
 ```
 
 Start with: "Build my agency's marketing system" or "Build a marketing system for my dental client."

@@ -77,7 +77,7 @@ Every campaign gets a tab in the audit log (`assets/audit-log/Campaign Audit Log
 When the user needs the audit log or the 30-day launch prompts, deliver them in this order of preference:
 1. **Google Drive connected:** create the audit log in their Drive from `assets/audit-log/Campaign Audit Log - Template.xlsx` (converted to a Google Sheet), fill Settings with their agency and owner name, and give them the link.
 2. **File tools available:** send `Campaign Audit Log - Template.xlsx` (and the Example on request) as files, plus `references/30-day-launch.md` as a document they can keep. Tell them to import the sheet with File > Import in Google Sheets.
-3. **Neither:** point them to the latest release at https://github.com/marketing142/ai-agency-playbooks/releases/latest, which carries the Template, the Example, `Code.gs` and the 30-Day Launch Prompts.
+3. **Neither:** point them to the latest release at https://github.com/RepStack-Marketing/ai-agency-playbooks/releases/latest, which carries the Template, the Example, `Code.gs` and the 30-Day Launch Prompts.
 
 ## Step 2: Build each document
 
